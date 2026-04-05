@@ -1,0 +1,2 @@
+// api/someApi.ts
+export {};

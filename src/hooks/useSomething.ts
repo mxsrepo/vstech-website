@@ -1,0 +1,2 @@
+// hooks/useSomething.ts
+export {};
